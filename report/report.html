@@ -4,27 +4,25 @@
 <meta charset="utf-8">
 <title>Electric Two-Wheeler Market Entry Study</title>
 <style>
-@page { size: A4; margin: 16mm 16mm 18mm 16mm;
-  @bottom-left { content: "EV two-wheeler market entry study · Nishant Goel · Dec 2026"; font: 7.5pt -apple-system, Helvetica, Arial, sans-serif; color: #888; }
+@page { size: A4; margin: 16mm 17mm 18mm 17mm;
+  @bottom-left { content: "Where to launch an electric two-wheeler in India · Nishant Goel · Dec 2026"; font: 7.5pt -apple-system, Helvetica, Arial, sans-serif; color: #888; }
   @bottom-right { content: counter(page); font: 7.5pt -apple-system, Helvetica, Arial, sans-serif; color: #888; } }
 * { box-sizing: border-box; }
-body { font-family: -apple-system, Helvetica, Arial, sans-serif; color: #191919; font-size: 9.6pt; line-height: 1.42; margin: 0; }
+body { font-family: -apple-system, Helvetica, Arial, sans-serif; color: #1d1d1d; font-size: 9.8pt; line-height: 1.5; margin: 0; }
 section { page-break-before: always; }
 section:first-of-type { page-break-before: avoid; }
 .kicker { font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: #1b64be; font-weight: 600; margin: 0 0 3px; }
-h1 { font-size: 21pt; line-height: 1.15; margin: 0 0 4px; color: #0e3d7e; }
-h2 { font-size: 14.5pt; line-height: 1.25; margin: 0 0 10px; color: #0e3d7e; }
-h3 { font-size: 10.5pt; margin: 12px 0 4px; color: #191919; }
+h1 { font-size: 21pt; line-height: 1.15; margin: 0 0 6px; color: #0e3d7e; }
+h2 { font-size: 14.5pt; line-height: 1.25; margin: 0 0 9px; color: #0e3d7e; }
+h3 { font-size: 10.4pt; margin: 11px 0 3px; color: #1d1d1d; }
 p { margin: 0 0 7px; }
-.sub { color: #555; margin-bottom: 14px; }
-.answer { border-left: 4px solid #257de0; background: #f2f7fe; padding: 9px 12px; margin: 10px 0 12px; font-size: 10.4pt; }
-.cols { display: flex; gap: 14px; }
+.sub { color: #555; margin-bottom: 12px; }
+.answer { border-left: 4px solid #257de0; background: #f2f7fe; padding: 9px 13px; margin: 8px 0 11px; font-size: 10.4pt; }
+.cols { display: flex; gap: 16px; }
 .cols > div { flex: 1; }
-.box { border: 1px solid #dde6f2; border-radius: 4px; padding: 8px 10px; }
-.box h3 { margin-top: 0; }
-ul { margin: 3px 0 7px; padding-left: 16px; }
+ul { margin: 3px 0 7px; padding-left: 17px; }
 li { margin-bottom: 3px; }
-table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 8.6pt; }
+table { border-collapse: collapse; width: 100%; margin: 5px 0 9px; font-size: 8.7pt; line-height: 1.4; }
 th { text-align: left; background: #0e3d7e; color: #fff; font-weight: 600; padding: 4px 6px; }
 td { padding: 4px 6px; border-bottom: 1px solid #e4e4e4; vertical-align: top; }
 td.n, th.n { text-align: right; white-space: nowrap; }
@@ -32,243 +30,199 @@ tr.tot td { font-weight: 700; border-top: 1.5px solid #0e3d7e; }
 img { width: 100%; display: block; margin: 4px 0 6px; }
 img.w80 { width: 80%; margin-left: auto; margin-right: auto; }
 img.w75 { width: 75%; margin-left: auto; margin-right: auto; }
+img.w72 { width: 72%; margin-left: auto; margin-right: auto; }
 .src { font-size: 7.6pt; color: #666; margin-top: 2px; }
-.so { background: #f7f7f7; border-radius: 4px; padding: 7px 10px; margin-top: 6px; }
-.so b { color: #0e3d7e; }
-.tag { display: inline-block; font-size: 7.5pt; padding: 1px 6px; border-radius: 8px; background: #e7f0fc; color: #0f4a96; font-weight: 600; }
+.takeaway { background: #f6f6f4; border-radius: 4px; padding: 8px 12px; margin-top: 8px; }
+.takeaway b { color: #0e3d7e; }
 .meta { font-size: 8.4pt; color: #555; border-top: 1px solid #ddd; padding-top: 6px; margin-top: 10px; }
 </style>
 </head>
 <body>
 
-<!-- 1. EXECUTIVE SUMMARY -->
+<!-- 1. SUMMARY -->
 <section>
-  <p class="kicker">Market strategy case study · December 2026</p>
-  <h1>Where should an electric two-wheeler maker launch next in India?</h1>
-  <p class="sub">A state-by-state entry recommendation built from VAHAN registrations, PIB charging data, MoHFW population projections and state EV policies · Nishant Goel, BITS Pilani</p>
+  <p class="kicker">A market entry case study · December 2026</p>
+  <h1>Where should a new electric two-wheeler maker launch in India?</h1>
+  <p class="sub">Nishant Goel, BITS Pilani. Built from public government data: VAHAN vehicle registrations, PIB charging-station counts, MoHFW population projections and state EV policies.</p>
 
-  <p class="kicker">Executive summary</p>
-  <div class="answer"><b>Enter Karnataka first, Tamil Nadu second and Maharashtra third.</b> Together these three states registered <b>8.0 lakh e-2Ws in 2026</b> (1 Jan - 15 Dec), worth about <b>₹9,650 crore</b> at an assumed ₹1.2 lakh average price. A 3% share by year 3 would be about <b>24,000 units and ₹290 crore</b> of annual revenue.</div>
+  <div class="answer"><b>The short answer: start in Karnataka, follow with Tamil Nadu, and take on Maharashtra third.</b> Between them, these three states registered 8.0 lakh electric two-wheelers in 2026 (up to 15 December). At an assumed ₹1.2 lakh a vehicle, that is roughly a ₹9,650 crore market. A newcomer that won 3% of it by year three would be selling about 24,000 vehicles and earning about ₹290 crore a year.</div>
 
-  <div class="cols">
-    <div class="box">
-      <h3>The market is growing fast</h3>
-      <ul>
-        <li>21.1 lakh e-2Ws were registered in India in 2026 YTD, <b>+57%</b> on 2025.</li>
-        <li>EVs are now <b>9.0%</b> of all two-wheeler registrations, up from 1.1% in 2021.</li>
-        <li>12 states account for 88% of volume. They are the scope of this study.</li>
-      </ul>
-    </div>
-    <div class="box">
-      <h3>The states differ sharply</h3>
-      <ul>
-        <li>EV share ranges from 5.4% (UP) to 16.9% (Odisha).</li>
-        <li>Concentration (HHI) ranges from 968 (Delhi) to 2,310 (Maharashtra, Bajaj 40%).</li>
-        <li>Public chargers per lakh people range from 1.0 (UP) to 8.9 (Karnataka).</li>
-      </ul>
-    </div>
-  </div>
+  <h3>Why now</h3>
+  <p>Electric two-wheelers (e-2Ws) stopped being a niche this year. Indians registered 21.1 lakh of them in 2026, 57% more than in 2025. They are now 9.0% of all two-wheelers sold, up from 1.1% in 2021. Twelve states account for 88% of these sales, so those twelve are the ones I compared.</p>
 
-  <h3>Why these three, in this order</h3>
+  <h3>Why these three states</h3>
+  <p>I scored each state on six things a newcomer cares about: how big the market is, how fast it is growing, how used buyers already are to EVs, how crowded it is, how easy it is to charge, and how much the state helps on price. Karnataka came first no matter how I weighted those six. Tamil Nadu and Maharashtra were the most consistent runners-up.</p>
   <table>
-    <tr><th>Phase</th><th>State</th><th>Evidence</th><th class="n">Score rank (5 weightings)</th></tr>
-    <tr><td>1 · months 0-12</td><td><b>Karnataka</b></td><td>2.57 lakh units; 16.4% EV share; densest charging (8.9 per lakh); leader Ather holds only 27%</td><td class="n">#1 in all 5</td></tr>
-    <tr><td>2 · months 9-18</td><td><b>Tamil Nadu</b></td><td>2.34 lakh units, +72% in 2026; least concentrated large market (HHI 1,436); road-tax waiver to Dec 2027; next to Karnataka</td><td class="n">Top 3 in 4 of 5</td></tr>
-    <tr><td>3 · months 18-30</td><td><b>Maharashtra</b></td><td>Largest market (3.13 lakh); strongest policy (EV Policy 2025-30). Entered last because Bajaj holds 40%</td><td class="n">Top 3 in 3 of 5</td></tr>
+    <tr><th>Order</th><th>State</th><th>In one line</th></tr>
+    <tr><td>First, months 0-12</td><td><b>Karnataka</b></td><td>A big market (2.57 lakh e-2Ws) where 1 in 6 two-wheelers sold is already electric, chargers are easy to find, and no maker has more than 27%.</td></tr>
+    <tr><td>Second, months 9-18</td><td><b>Tamil Nadu</b></td><td>The most open of the large markets, up 72% this year, with its road-tax waiver running to 2027. It is also next door to Karnataka.</td></tr>
+    <tr><td>Third, months 18-30</td><td><b>Maharashtra</b></td><td>The biggest prize (3.13 lakh) with strong state support, but Bajaj alone sells 40% of e-2Ws there. Best tackled once the product is proven.</td></tr>
   </table>
 
   <div class="cols">
-    <div><h3>Key risks</h3>
-      <ul>
-        <li>Four incumbents (TVS, Bajaj, Ather, Ola) hold about 76% of the 12-state market.</li>
-        <li>Incentives lapse: UP and Gujarat lost theirs in 2025-26.</li>
-        <li>Public charging in Tamil Nadu is thin (4.3 stations per 1,000 e-2Ws, vs Karnataka's 10.6).</li>
-      </ul></div>
-    <div><h3>Watchlist</h3>
-      <ul>
-        <li><b>Delhi:</b> most fragmented and dense chargers, but small (66k units).</li>
-        <li><b>Odisha:</b> +100% in 2026 and 16.9% EV share, but its policy expires 31 Dec 2026.</li>
-        <li><b>Uttar Pradesh:</b> fastest growth (70% CAGR), but only 5.4% EV share.</li>
-      </ul></div>
+    <div><h3>What could go wrong</h3>
+      <p>Four companies (TVS, Bajaj, Ather and Ola) already sell about three in every four e-2Ws, and they can cut prices faster than a newcomer can. State incentives come and go: Uttar Pradesh and Gujarat let theirs lapse in 2025-26. Charging outside Karnataka is thin.</p></div>
+    <div><h3>Worth keeping an eye on</h3>
+      <p><b>Delhi</b> is the least crowded market but also the smallest (66,000 units). <b>Odisha</b> doubled this year, but its EV policy ends on 31 December 2026. <b>Uttar Pradesh</b> is growing fastest, but only 5.4% of its two-wheelers are electric so far.</p></div>
   </div>
-  <p class="meta">All figures are computed from public data accessed 15 Dec 2026. Average selling price and entrant shares are stated assumptions. Code and data: github.com/notnishantgoel/ev-2w-market-entry</p>
+  <p class="meta">Every figure here comes from public data I collected and checked on 15 December 2026. Two inputs are my own assumptions, not data: the ₹1.2 lakh average price and the 1-3% share a newcomer might win. Code and data: github.com/notnishantgoel/ev-2w-market-entry</p>
 </section>
 
-<!-- 2. FRAMEWORK -->
+<!-- 2. APPROACH -->
 <section>
-  <p class="kicker">Approach</p>
-  <h2>Six lenses, one transparent score, tested under five weightings</h2>
-  <p>The client question is where an entrant can sell the most, soonest, at the lowest cost to win share. It splits into six measurable lenses. Each metric is rescaled 0-100 across the 12 states (worst = 0, best = 100). The weighted sum gives the attractiveness score.</p>
+  <p class="kicker">How I approached it</p>
+  <h2>Six questions, one score, and a check that the answer doesn't hinge on my weights</h2>
+  <p>A good first market is one where a newcomer can sell plenty of vehicles soon, without fighting an entrenched leader for every sale. I turned that into six measurable questions.</p>
   <table>
-    <tr><th>Lens</th><th>Question</th><th>Metric</th><th class="n">Base weight</th></tr>
-    <tr><td>Size</td><td>How many buyers are there today?</td><td>e-2W registrations, 2026 YTD</td><td class="n">25%</td></tr>
-    <tr><td>Growth</td><td>How fast are new buyers arriving?</td><td>e-2W CAGR 2022 → 2025</td><td class="n">20%</td></tr>
-    <tr><td>Adoption</td><td>Do buyers already accept EVs?</td><td>e-2W share of all 2W registrations, 2026 YTD</td><td class="n">10%</td></tr>
-    <tr><td>Competition</td><td>Can a newcomer win share?</td><td>HHI of 2025 maker shares (lower is better)</td><td class="n">15%</td></tr>
-    <tr><td>Charging</td><td>Is range anxiety addressed?</td><td>Public charging stations per lakh people</td><td class="n">15%</td></tr>
-    <tr><td>Policy</td><td>Does the state lower the on-road price?</td><td>0-3 score: road-tax waiver (0-2) + purchase incentive (0-1)</td><td class="n">15%</td></tr>
+    <tr><th>The question</th><th>How I measured it</th><th class="n">Weight</th></tr>
+    <tr><td>How big is the market today?</td><td>e-2W registrations, 1 Jan - 15 Dec 2026</td><td class="n">25%</td></tr>
+    <tr><td>How fast are new buyers arriving?</td><td>Yearly growth in e-2W registrations, 2022 to 2025</td><td class="n">20%</td></tr>
+    <tr><td>Are buyers already used to EVs?</td><td>Electric share of all two-wheeler registrations, 2026</td><td class="n">10%</td></tr>
+    <tr><td>Can a newcomer win share?</td><td>How concentrated maker shares were in 2025 (the HHI, explained on page 5)</td><td class="n">15%</td></tr>
+    <tr><td>Is charging easy?</td><td>Public charging stations per lakh people</td><td class="n">15%</td></tr>
+    <tr><td>Does the state help on price?</td><td>A 0-3 policy score: up to 2 points for a road-tax waiver, 1 for a purchase subsidy</td><td class="n">15%</td></tr>
+  </table>
+  <p>For each question, the best state gets 100, the worst gets 0, and the rest fall in between. A state's overall score is the weighted average of its six.</p>
+  <p>Weights are a judgement call, and a different analyst could reasonably choose others. So I reran the ranking with four other sets of weights, to see whether the answer survives.</p>
+  <table>
+    <tr><th>Weighting</th><th>The thinking behind it</th><th class="n">Size</th><th class="n">Growth</th><th class="n">EV share</th><th class="n">Crowding</th><th class="n">Charging</th><th class="n">Policy</th></tr>
+    <tr><td>Base case</td><td>A balanced view</td><td class="n">25</td><td class="n">20</td><td class="n">10</td><td class="n">15</td><td class="n">15</td><td class="n">15</td></tr>
+    <tr><td>Demand-led</td><td>Go where the volume is</td><td class="n">40</td><td class="n">25</td><td class="n">10</td><td class="n">10</td><td class="n">10</td><td class="n">5</td></tr>
+    <tr><td>Policy-neutral</td><td>Ignore policy, where my evidence is weakest</td><td class="n">30</td><td class="n">25</td><td class="n">10</td><td class="n">20</td><td class="n">15</td><td class="n">0</td></tr>
+    <tr><td>Entrant-friendly</td><td>Favour open markets with good charging</td><td class="n">20</td><td class="n">15</td><td class="n">10</td><td class="n">25</td><td class="n">20</td><td class="n">10</td></tr>
+    <tr><td>Equal weights</td><td>No judgement at all</td><td class="n">16.7</td><td class="n">16.7</td><td class="n">16.7</td><td class="n">16.7</td><td class="n">16.7</td><td class="n">16.7</td></tr>
   </table>
 
-  <h3>Sensitivity scenarios</h3>
-  <table>
-    <tr><th>Scenario</th><th>Idea</th><th class="n">Size</th><th class="n">Growth</th><th class="n">Adopt.</th><th class="n">Comp.</th><th class="n">Charg.</th><th class="n">Policy</th></tr>
-    <tr><td>Base case</td><td>Balanced view</td><td class="n">25</td><td class="n">20</td><td class="n">10</td><td class="n">15</td><td class="n">15</td><td class="n">15</td></tr>
-    <tr><td>Demand-led</td><td>Volume first</td><td class="n">40</td><td class="n">25</td><td class="n">10</td><td class="n">10</td><td class="n">10</td><td class="n">5</td></tr>
-    <tr><td>Policy-neutral</td><td>Ignore policy (weakest evidence)</td><td class="n">30</td><td class="n">25</td><td class="n">10</td><td class="n">20</td><td class="n">15</td><td class="n">0</td></tr>
-    <tr><td>Entrant-friendly</td><td>Open markets and charging first</td><td class="n">20</td><td class="n">15</td><td class="n">10</td><td class="n">25</td><td class="n">20</td><td class="n">10</td></tr>
-    <tr><td>Equal weights</td><td>No judgement</td><td class="n">16.7</td><td class="n">16.7</td><td class="n">16.7</td><td class="n">16.7</td><td class="n">16.7</td><td class="n">16.7</td></tr>
-  </table>
-
-  <h3>Data</h3>
-  <table>
-    <tr><th>Source</th><th>Used for</th><th>Coverage</th></tr>
-    <tr><td>VAHAN4 dashboard (Ministry of Road Transport &amp; Highways)</td><td>All 2W and e-2W registrations by state; e-2W by maker</td><td>36 states, 2021-2025 and 2026 to 15 Dec; makers for 12 states, 2025</td></tr>
-    <tr><td>PIB release PRID 2151390 (Ministry of Heavy Industries, 1 Aug 2025)</td><td>Public EV charging stations</td><td>36 states, 29,277 stations</td></tr>
-    <tr><td>MoHFW / National Commission on Population, Population Projections 2011-2036, Table 11</td><td>Population, 1 July 2025</td><td>All states</td></tr>
-    <tr><td>State EV policy documents and press reports</td><td>Policy score</td><td>12 states; evidence level logged</td></tr>
-  </table>
-  <p><b>Scope.</b> The 12 largest e-2W states by 2025 registrations hold 87.4% of 2025 volume (88.2% of 2026 YTD). The next state, Chhattisgarh, had 31,009 units in 2025.</p>
-  <p><b>Cleaning.</b> Indian digit grouping was removed. State names were mapped to VAHAN's spelling. Maker-name variants were merged. Makers with fewer than 100 units in a state were grouped as "others". Every state's maker table was checked to add up exactly to its e-2W total.</p>
+  <h3>Where the numbers come from</h3>
+  <ul>
+    <li><b>VAHAN dashboard</b> (Ministry of Road Transport &amp; Highways): registrations of all two-wheelers and of e-2Ws, by state, 2021 to 2026. Also e-2W sales by maker in each of the 12 states for 2025.</li>
+    <li><b>PIB release, 1 Aug 2025</b> (Ministry of Heavy Industries): 29,277 public charging stations, by state.</li>
+    <li><b>MoHFW population projections</b>: each state's population on 1 July 2025.</li>
+    <li><b>State EV policies</b>: the official document where I could find it, and news reports for later changes. Each state's evidence is labelled.</li>
+  </ul>
+  <p>The 12 states with the most e-2W sales in 2025 made 87% of that year's sales. The 13th, Chhattisgarh, sold 31,009. To check the maker data, I confirmed that each state's maker figures add up exactly to its total.</p>
 </section>
 
 <!-- 3. CONTEXT -->
 <section>
-  <p class="kicker">Market context</p>
-  <h2>e-2W registrations have grown 13-fold since 2021, and 2026 was the biggest step up yet</h2>
+  <p class="kicker">The market</p>
+  <h2>Electric two-wheelers went mainstream in 2026</h2>
   <img src="../charts/01_national_trend.png" class="w80" alt="India e-2W registrations by year">
-  <div class="cols">
-    <div class="box"><h3>+57% in 2026</h3><p>21.1 lakh e-2Ws to 15 Dec 2026, against 13.4 lakh in all of 2025. Growth had slowed to +10% in 2025.</p></div>
-    <div class="box"><h3>9.0% of all two-wheelers</h3><p>EV share rose from 6.4% to 9.0% in a year. Total two-wheeler registrations grew 11% (210 → 235 lakh).</p></div>
-    <div class="box"><h3>Concentrated in 12 states</h3><p>The study's 12 states take 88% of e-2W volume. Maharashtra, Karnataka and Tamil Nadu alone take 38%.</p></div>
-  </div>
-  <div class="so"><b>So what:</b> the category is moving to the mass market. An entrant launching in 2027 joins a market that is still growing fast, but every state will be contested by the established makers.</div>
+  <p>For three years, growth had been steady but slowing. Sales rose to 12.1 lakh in 2024, then only 10% more in 2025, to 13.4 lakh. Then 2026 jumped: 21.1 lakh by mid-December, up 57%.</p>
+  <p>Not all of that comes from a bigger two-wheeler market. Total two-wheeler registrations grew 11%, from 210 to 235 lakh. The rest is people choosing electric. The electric share went from 6.4% to 9.0% in a single year.</p>
+  <p>Sales are also concentrated. Twelve states make 88% of e-2W sales, and Maharashtra, Karnataka and Tamil Nadu alone make 38%.</p>
+  <div class="takeaway"><b>What this means for a newcomer:</b> this cuts both ways. The market is growing fast enough to make room for a new brand. But the established makers now take e-2Ws seriously, and they will defend every state worth entering.</div>
 </section>
 
 <!-- 4. DEMAND -->
 <section>
-  <p class="kicker">Finding 1 · Demand</p>
-  <h2>The big three markets are also high-adoption markets; UP and MP grow fastest from a low base</h2>
+  <p class="kicker">Demand</p>
+  <h2>The biggest markets are also the places where buyers are most used to EVs</h2>
   <img src="../charts/02_state_size_growth.png" alt="e-2W volume and growth by state">
-  <img src="../charts/03_penetration_vs_growth.png" class="w75" alt="EV penetration vs growth">
-  <ul>
-    <li><b>Karnataka</b> combines scale (2.57 lakh) with the second-highest EV share (16.4%). Buyers there need the least convincing.</li>
-    <li><b>Uttar Pradesh</b> (70% CAGR) and <b>Madhya Pradesh</b> (64%) are the fastest growing. UP's EV share is only 5.4% in India's largest two-wheeler market (32.9 lakh 2W in 2026 YTD). This is a large future prize, but a slower market to educate.</li>
-    <li><b>Gujarat</b> (−3% a year, 2022-25) and <b>Delhi</b> (+2%) stagnated until 2026, when they grew 63% and 79%.</li>
-  </ul>
+  <img src="../charts/03_penetration_vs_growth.png" class="w72" alt="EV share vs growth">
+  <p><b>Karnataka</b> stands out because it combines size with maturity. It is the second-largest market (2.57 lakh), and 16.4% of its two-wheelers sold this year were electric, nearly twice the national 9.0%. A newcomer there does not have to convince people that e-2Ws work, only that its scooter is the one to buy.</p>
+  <p><b>Uttar Pradesh</b> and <b>Madhya Pradesh</b> are growing fastest, at 70% and 64% a year from 2022 to 2025. But they started low. Only 5.4% of UP's two-wheelers are electric, in India's largest two-wheeler market (32.9 lakh sold in 2026). It will be a big prize one day, but a newcomer would be paying to educate buyers who are not ready yet.</p>
+  <p><b>Gujarat</b> and <b>Delhi</b> barely grew between 2022 and 2025 (−3% and +2% a year), then grew 63% and 79% in 2026. One good year is not yet a trend.</p>
 </section>
 
 <!-- 5. COMPETITION -->
 <section>
-  <p class="kicker">Finding 2 · Competition</p>
-  <h2>Four makers hold three-quarters of the market, but who leads differs state by state</h2>
+  <p class="kicker">Competition</p>
+  <h2>Four companies sell three in four e-2Ws, but each state has its own favourite</h2>
   <img src="../charts/04_maker_share.png" alt="Maker shares by state">
-  <div class="cols">
-    <div>
-      <ul>
-        <li>Across the 12 states, 2025 shares were: <b>TVS 23.5%</b>, <b>Bajaj 21.1%</b>, <b>Ather 16.9%</b>, <b>Ola 14.2%</b>, Hero MotoCorp 8.1%, Greaves 3.9%.</li>
-        <li>Leadership is regional. Ather leads Karnataka (27%) and Kerala (29%). Bajaj leads Maharashtra (40%) and Gujarat (26%). TVS leads 7 of the 12 states.</li>
-      </ul>
-    </div>
-    <div>
-      <ul>
-        <li><b>Most open:</b> Delhi (HHI 968; no maker above 17%) and Tamil Nadu (1,436; five makers above 9%).</li>
-        <li><b>Hardest to break into:</b> Maharashtra (2,310) and Madhya Pradesh (2,033).</li>
-      </ul>
-    </div>
-  </div>
-  <div class="so"><b>So what:</b> an entrant should avoid a head-on fight with a dominant local leader in year 1. Karnataka's leader holds 27% and Tamil Nadu's 24%, against 40% in Maharashtra.</div>
-  <p class="src">HHI = sum of squared % shares of named makers (≥100 units); 1,500-2,500 is usually read as moderately concentrated.</p>
+  <p>Across the 12 states in 2025, <b>TVS</b> sold 23.5% of e-2Ws, <b>Bajaj</b> 21.1%, <b>Ather</b> 16.9% and <b>Ola</b> 14.2%. Hero MotoCorp (8.1%) and Greaves (3.9%) came next. The leader changes from state to state. Ather leads in Karnataka (27%) and Kerala (29%), Bajaj in Maharashtra (40%), Gujarat (26%) and, narrowly, Andhra Pradesh, and TVS in the remaining seven.</p>
+  <p>To compare how crowded each state is, I used the <b>Herfindahl-Hirschman Index (HHI)</b>: square each maker's percentage share and add the results. A market split among many small players scores close to 0, and a monopoly scores 10,000. Between 1,500 and 2,500 is usually called moderately concentrated.</p>
+  <p>On that measure, <b>Delhi</b> (968, where no maker has more than 17%) and <b>Tamil Nadu</b> (1,436, with five makers above 9%) are the most open. <b>Maharashtra</b> (2,310) and <b>Madhya Pradesh</b> (2,033) are the hardest to break into.</p>
+  <div class="takeaway"><b>What this means for a newcomer:</b> in year one, avoid a state where one company dominates. The leader holds 27% in Karnataka and 24% in Tamil Nadu, against 40% in Maharashtra.</div>
+  <p class="src">The HHI here counts makers with at least 100 sales in a state; the long tail of tiny makers is left out, which barely moves the number.</p>
 </section>
 
-<!-- 6. INFRA + POLICY -->
+<!-- 6. CHARGING + POLICY -->
 <section>
-  <p class="kicker">Findings 3 and 4 · Charging and policy</p>
-  <h2>Karnataka and Delhi lead on charging; policy support is broad but uneven and often time-limited</h2>
+  <p class="kicker">Charging and state policy</p>
+  <h2>Karnataka is far ahead on charging; state incentives separate the leaders less than you might expect</h2>
   <img src="../charts/05_charging.png" alt="Charging density">
+  <p>Karnataka has 6,097 public charging stations, almost 9 for every lakh people. Only Delhi comes close. Uttar Pradesh, Madhya Pradesh and Odisha have about 1 per lakh. In fairness, most e-2W owners charge at home, and many of these public stations were built for cars. So charging counts for only 15% of the score.</p>
   <table>
-    <tr><th>State</th><th class="n">Score</th><th>2026 e-2W incentive</th><th>Evidence</th></tr>
-    <tr><td>Maharashtra</td><td class="n">3</td><td>100% MV-tax exemption, EV Policy 2025-30; purchase incentive</td><td>secondary</td></tr>
-    <tr><td>Odisha</td><td class="n">3</td><td>Road-tax and registration waiver; purchase incentive; policy to 31 Dec 2026</td><td>official + secondary</td></tr>
-    <tr><td>Rajasthan</td><td class="n">3</td><td>Reported road-tax exemption (low confidence); SGST reimbursement</td><td>secondary</td></tr>
-    <tr><td>Andhra Pradesh</td><td class="n">3</td><td>Road-tax exemption, EV Policy 4.0 (2024-29); reported 5% subsidy</td><td>secondary</td></tr>
-    <tr><td>Delhi</td><td class="n">3</td><td>EV Policy 2026: ₹10,000/kWh up to ₹30,000 per e-2W</td><td>secondary</td></tr>
-    <tr><td>Karnataka · Tamil Nadu · Telangana</td><td class="n">2</td><td>Full road-tax exemption; no purchase subsidy</td><td>secondary; Telangana official</td></tr>
-    <tr><td>UP · MP · Kerala · Gujarat</td><td class="n">1</td><td>Waiver lapsed, first-year only, or reduced tax rate</td><td>MP official; others secondary</td></tr>
+    <tr><th>State</th><th class="n">Score</th><th>What the state offers e-2W buyers in 2026</th><th>How sure I am</th></tr>
+    <tr><td>Maharashtra</td><td class="n">3</td><td>No road tax under its 2025-30 EV policy, plus a purchase incentive</td><td>News reports</td></tr>
+    <tr><td>Odisha</td><td class="n">3</td><td>Road tax and registration waived, plus a subsidy, but only until 31 Dec 2026</td><td>Official + news</td></tr>
+    <tr><td>Rajasthan</td><td class="n">3</td><td>Reported road-tax waiver and a GST refund</td><td>News, low confidence</td></tr>
+    <tr><td>Andhra Pradesh</td><td class="n">3</td><td>Road-tax waiver to 2029 and a reported 5% subsidy</td><td>News reports</td></tr>
+    <tr><td>Delhi</td><td class="n">3</td><td>New 2026 policy: up to ₹30,000 off an e-2W</td><td>News reports</td></tr>
+    <tr><td>Karnataka, Tamil Nadu, Telangana</td><td class="n">2</td><td>No road tax, but no purchase subsidy</td><td>Telangana official; others news</td></tr>
+    <tr><td>UP, MP, Kerala, Gujarat</td><td class="n">1</td><td>Waiver lapsed or first-year only, or a reduced tax rate</td><td>MP official; others news</td></tr>
   </table>
-  <div class="so"><b>So what:</b> charging favours Karnataka strongly. Policy cannot separate the top states much: all three recommended states fully waive road tax. Because several policy scores rest on press reports, the result was re-run with policy weighted at zero. The top 3 did not change.</div>
+  <div class="takeaway"><b>What this means for a newcomer:</b> all three recommended states already waive road tax, so policy doesn't separate them much. Several of these scores rest on news reports rather than the government order itself, so I also ran the ranking with policy ignored. The top three stayed the same.</div>
 </section>
 
-<!-- 7. SCORE + SENSITIVITY -->
+<!-- 7. SCORES -->
 <section>
-  <p class="kicker">Synthesis</p>
-  <h2>Karnataka ranks first under every weighting; Tamil Nadu and Maharashtra are the most robust followers</h2>
-  <img src="../charts/06_score_components.png" class="w75" alt="Component scores">
-  <img src="../charts/07_sensitivity_ranks.png" class="w75" alt="Ranks under five weightings">
-  <ul>
-    <li><b>Karnataka</b> scores 68/100 in the base case, 10 points clear of the next state, and is #1 in all five weightings. No lens scores below 39.</li>
-    <li><b>Maharashtra (57)</b> wins on size and policy but scores 0 on competition. <b>Tamil Nadu (52)</b> is balanced, with charging its only weak lens.</li>
-    <li><b>Delhi (51)</b> and <b>Odisha (50)</b> sit close behind. Delhi rises to #2 when competition and charging are weighted up, but it is the smallest market and grew only 2% a year in 2022-25. Odisha reaches #3 only under equal weights.</li>
-    <li>The gap between #3 and #5 is under 2 points, so the order below Karnataka needs judgement, set out on the next page.</li>
-  </ul>
+  <p class="kicker">Putting it together</p>
+  <h2>Karnataka wins under every weighting; the next few places are closer</h2>
+  <img src="../charts/06_score_components.png" class="w72" alt="Component scores">
+  <img src="../charts/07_sensitivity_ranks.png" class="w72" alt="Ranks under five weightings">
+  <p><b>Karnataka</b> scores 68 out of 100 in the base case, 10 points ahead of the next state, and ranks first under all five weightings. No single area drags it down: its weakest score is 39, for growth.</p>
+  <p><b>Maharashtra</b> (57) wins on size and policy but scores zero on crowding. <b>Tamil Nadu</b> (52) is solid almost everywhere except charging. Just behind are <b>Delhi</b> (51) and <b>Odisha</b> (50). Delhi climbs to second when crowding and charging are weighted up, but it is the smallest market and hardly grew from 2022 to 2025.</p>
+  <p>Third and fifth place are less than 2 points apart. Below Karnataka the ranking alone doesn't settle the order, so the next page adds some judgement.</p>
 </section>
 
 <!-- 8. RECOMMENDATION -->
 <section>
   <p class="kicker">Recommendation</p>
-  <h2>A three-phase entry, starting in Karnataka and expanding along the southern corridor before Maharashtra</h2>
+  <h2>Start in Karnataka, move to Tamil Nadu, then take on Maharashtra</h2>
   <table>
-    <tr><th>Phase</th><th>State</th><th>Rationale</th><th>Entry moves</th></tr>
-    <tr><td>1 · 0-12 months</td><td><b>Karnataka</b></td><td>#1 in every scenario; buyers already convinced (16.4%); best charging; no dominant leader</td><td>Launch in Bengaluru; position against Ather (27%) on price or a niche (e.g. fleet or delivery riders)</td></tr>
-    <tr><td>2 · 9-18 months</td><td><b>Tamil Nadu</b></td><td>Most open large market (HHI 1,436); +72% in 2026; waiver to Dec 2027. Scored just below Maharashtra in the base case, but more robust (top 3 in 4 of 5 vs 3 of 5) and easier to win share in</td><td>Share the service and parts network with Karnataka; bundle home chargers to offset 2.3 public stations per lakh people</td></tr>
-    <tr><td>3 · 18-30 months</td><td><b>Maharashtra</b></td><td>Largest prize (3.13 lakh units) and policy support to 2030, but Bajaj holds 40%</td><td>Enter once product and dealer economics are proven; start with Pune and Mumbai</td></tr>
+    <tr><th>When</th><th>Where</th><th>Why</th><th>How to go in</th></tr>
+    <tr><td>Months 0-12</td><td><b>Karnataka</b></td><td>First under every weighting. Buyers already accept e-2Ws, charging is easy, and no one dominates.</td><td>Launch in Bengaluru. Don't fight Ather (27%) head-on: compete on price or pick a niche, such as delivery riders.</td></tr>
+    <tr><td>Months 9-18</td><td><b>Tamil Nadu</b></td><td>The most open large market, up 72% this year, and road tax is waived to 2027. It scored just below Maharashtra in the base case, but it made the top three more often (4 of 5 vs 3 of 5) and is easier to win share in.</td><td>Run service and spare parts from the same southern network as Karnataka. Offer a home charger to make up for few public stations.</td></tr>
+    <tr><td>Months 18-30</td><td><b>Maharashtra</b></td><td>The biggest market (3.13 lakh), with state support to 2030. But Bajaj sells 40% of e-2Ws here.</td><td>Go in once the product and dealer model have proven themselves. Start in Pune and Mumbai.</td></tr>
   </table>
 
-  <h3>Rough market sizing</h3>
-  <p>Logic: <b>units × average selling price</b>, and <b>units × entrant share × ASP</b>. Volumes are actual 2026 registrations (1 Jan - 15 Dec), held flat. <b>Assumptions:</b> ASP ₹1.2 lakh (range ₹1.0-1.4 lakh); entrant share 1% in year 1 and 3% in year 3. These are not data.</p>
+  <h3>How big is the opportunity?</h3>
+  <p>A rough way to size it: take this year's actual sales, multiply by an average price, then ask what share a newcomer could win. I kept sales flat at 2026 levels, which is cautious given 57% growth this year. I assumed a <b>₹1.2 lakh</b> average price (₹1.0-1.4 lakh range) and a share of <b>1% in year one, rising to 3% by year three</b>. These are assumptions, not data.</p>
   <table>
-    <tr><th>State</th><th class="n">e-2W units, 2026 YTD</th><th class="n">Market value, ₹ cr</th><th class="n">Range, ₹ cr</th><th class="n">Y1 units (1%)</th><th class="n">Y3 units (3%)</th><th class="n">Y3 revenue, ₹ cr</th></tr>
+    <tr><th>State</th><th class="n">e-2Ws sold, 2026</th><th class="n">Market, ₹ crore</th><th class="n">Range, ₹ crore</th><th class="n">Year 1 at 1%</th><th class="n">Year 3 at 3%</th><th class="n">Year 3 revenue, ₹ cr</th></tr>
     <tr><td>Karnataka</td><td class="n">256,607</td><td class="n">3,079</td><td class="n">2,566 - 3,592</td><td class="n">2,566</td><td class="n">7,698</td><td class="n">92</td></tr>
     <tr><td>Tamil Nadu</td><td class="n">234,487</td><td class="n">2,814</td><td class="n">2,345 - 3,283</td><td class="n">2,345</td><td class="n">7,035</td><td class="n">84</td></tr>
     <tr><td>Maharashtra</td><td class="n">313,152</td><td class="n">3,758</td><td class="n">3,132 - 4,384</td><td class="n">3,132</td><td class="n">9,395</td><td class="n">113</td></tr>
-    <tr class="tot"><td>Top 3 combined</td><td class="n">804,246</td><td class="n">9,651</td><td class="n">8,042 - 11,259</td><td class="n">8,042</td><td class="n">24,127</td><td class="n">290</td></tr>
+    <tr class="tot"><td>All three</td><td class="n">804,246</td><td class="n">9,651</td><td class="n">8,042 - 11,259</td><td class="n">8,042</td><td class="n">24,127</td><td class="n">290</td></tr>
   </table>
-  <p>For scale, Greaves, the 6th-largest maker, held 3.9% of the 12 states' volume in 2025. A 3% share by year 3 is ambitious but not out of line. Holding volume flat is conservative, given +57% national growth in 2026.</p>
+  <p>Is 3% realistic? For comparison, Greaves, the sixth-biggest maker, had 3.9% of these 12 states in 2025. So it is a stretch, but not a fantasy.</p>
 
-  <h3>Key risks and mitigations</h3>
-  <table>
-    <tr><th>Risk</th><th>Evidence</th><th>Mitigation</th></tr>
-    <tr><td>Incumbent price war</td><td>TVS, Bajaj, Ather, Ola ≈ 76% share</td><td>Niche positioning; asset-light launch; staged capacity</td></tr>
-    <tr><td>Policy reversal</td><td>UP waiver lapsed Oct 2025; Gujarat's 1% rate lapsed Mar 2026; Karnataka ended car exemptions in 2026</td><td>Business case must work without waivers; phase 1-2 states have waivers running to 2027 or with no announced end</td></tr>
-    <tr><td>Thin charging outside Karnataka</td><td>Tamil Nadu 4.3 stations per 1,000 e-2Ws vs Karnataka 10.6</td><td>Home charger bundle; battery-swap partnership</td></tr>
-  </table>
+  <h3>What could go wrong, and what to do about it</h3>
+  <ul>
+    <li><b>The big four cut prices.</b> TVS, Bajaj, Ather and Ola together have about 76% of the market and deeper pockets. Pick a niche rather than a price war, and add capacity in steps rather than all at once.</li>
+    <li><b>Incentives disappear.</b> UP's waiver ended in October 2025, Gujarat's reduced rate in March 2026, and Karnataka stopped exempting electric cars in 2026. The business case should still work with no state help at all.</li>
+    <li><b>Charging is thin beyond Karnataka.</b> Tamil Nadu has 4.3 public stations per 1,000 e-2Ws on the road, against 10.6 in Karnataka. Bundle home chargers, or partner with a battery-swapping network.</li>
+  </ul>
 </section>
 
 <!-- 9. APPENDIX -->
 <section>
   <p class="kicker">Appendix</p>
-  <h2>Sources, method notes and limitations</h2>
-  <h3>Sources (all accessed 15 Dec 2026)</h3>
+  <h2>Sources, and what this analysis can't tell you</h2>
+  <h3>Sources (all accessed 15 December 2026)</h3>
   <ul>
-    <li>VAHAN4 dashboard, MoRTH: vahan.parivahan.gov.in/vahan4dashboard/vahan/view/reportview.xhtml. State-wise registrations by calendar year (Vehicle Category = the three 2W categories; Fuel = ELECTRIC(BOV) + PURE EV for e-2W); maker-wise for 12 states, 2025; 2026 YTD via Vehicle Category Group.</li>
-    <li>PIB, Ministry of Heavy Industries, Rajya Sabha reply, 1 Aug 2025 (PRID 2151390): public EV charging stations by state, Ministry of Power data.</li>
-    <li>MoHFW / National Commission on Population, <i>Population Projections for India and States 2011-2036</i>, Table 11 (1 July 2025): nhm.gov.in.</li>
-    <li>State EV policies: MP EV Policy 2025 (invest.mp.gov.in); Telangana G.O.Ms.No.12 of 2021 (transport.telangana.gov.in); Odisha EV Policy 2021 (greenenergyinvest.odisha.gov.in); AP G.O.MS.No.74 of 2018 (beeindia.gov.in); UP EV Policy 2022 summary (invest.up.gov.in); press reports for later amendments. Every link is in data/raw/state_ev_policy_2w_dec2026.csv.</li>
+    <li><b>VAHAN4 dashboard</b>, Ministry of Road Transport &amp; Highways (vahan.parivahan.gov.in/vahan4dashboard). E-2Ws are vehicles in the three two-wheeler categories with fuel type "ELECTRIC(BOV)" or "PURE EV". Maker figures cover 12 states for 2025. The 2026 figures run from 1 January to 15 December.</li>
+    <li><b>PIB press release PRID 2151390</b>, 1 August 2025: a Ministry of Heavy Industries answer in the Rajya Sabha, using Ministry of Power data.</li>
+    <li><b>Population Projections for India and States 2011-2036</b>, MoHFW / National Commission on Population, Table 11 (population on 1 July 2025), nhm.gov.in.</li>
+    <li><b>State EV policies:</b> official documents for Madhya Pradesh (2025 policy), Telangana (G.O.Ms.No.12 of 2021), Odisha (2021 policy) and Andhra Pradesh (G.O.MS.No.74 of 2018), plus news reports for later changes. Every link is in the repository, in data/raw/state_ev_policy_2w_dec2026.csv.</li>
   </ul>
-  <h3>Method notes</h3>
+  <h3>A few choices worth knowing about</h3>
   <ul>
-    <li>CAGR uses 2022 as the base: 2021 volumes were tiny and Covid-hit, which would inflate growth.</li>
-    <li>HHI excludes makers with fewer than 100 units in a state, so it is a slight lower bound. Even Telangana's 2,324-unit unattributed VAHAN row would add at most about 15 points.</li>
-    <li>Charging per 1,000 e-2Ws uses 2021-2025 registrations as a proxy for the fleet on the road.</li>
-    <li>Policy rubric: road tax 2 = 100% exemption in force in 2026, 1 = partial, first-year-only or lapsed in 2026, 0 = none; +1 for a state purchase or SGST incentive.</li>
+    <li>Growth is measured from 2022, not 2021. In 2021, sales were tiny and hit by Covid, which would make every state look like a rocket.</li>
+    <li>The crowding measure (HHI) skips makers with fewer than 100 sales in a state. Even Telangana's largest unattributed group (2,324 vehicles) would add only about 15 points if it were one company.</li>
+    <li>"e-2Ws on the road" means e-2Ws registered from 2021 to 2025. That ignores older vehicles and any that have been scrapped.</li>
+    <li>Policy score: 2 points for a full road-tax waiver in force in 2026, 1 for a partial one or one that lapsed during 2026, and 1 more for a purchase subsidy.</li>
   </ul>
-  <h3>Limitations</h3>
+  <h3>What this analysis can't tell you</h3>
   <ul>
-    <li>2026 data runs to 15 Dec. Maker shares are for 2025.</li>
-    <li>Public charging counts include car chargers and date from Aug 2025. Home charging is not observed.</li>
-    <li>Several policy scores rely on secondary sources. The policy-neutral scenario shows the top 3 does not depend on them.</li>
-    <li>Pricing, margins, dealer economics and city-level demand are outside this study. Average price and share are assumptions.</li>
+    <li>Maker shares are for 2025, so they may have moved during 2026.</li>
+    <li>The charging count includes car chargers, dates from August 2025, and says nothing about home charging.</li>
+    <li>Some policy scores rest on news reports. Ignoring policy entirely leaves the top three unchanged.</li>
+    <li>Prices, margins, dealer economics and city-level demand are outside this study. They are the obvious next step before committing money.</li>
   </ul>
-  <p class="meta">Reproducible analysis: github.com/notnishantgoel/ev-2w-market-entry (Python, pandas, Jupyter). Prepared by Nishant Goel, BITS Pilani, December 2026.</p>
+  <p class="meta">The full analysis is reproducible from the public repository (Python, pandas, Jupyter): github.com/notnishantgoel/ev-2w-market-entry. Prepared by Nishant Goel, BITS Pilani, December 2026.</p>
 </section>
 
 </body>
