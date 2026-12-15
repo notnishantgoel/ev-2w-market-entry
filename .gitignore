@@ -1,0 +1,6 @@
+.venv/
+data/raw/downloads/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+report/build/
