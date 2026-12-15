@@ -1,0 +1,192 @@
+{
+ "national": {
+  "2021": {
+   "all_2w": 14531753.0,
+   "e_2w": 164206.0,
+   "penetration_pct": 1.13
+  },
+  "2022": {
+   "all_2w": 16205312.0,
+   "e_2w": 661652.0,
+   "penetration_pct": 4.08
+  },
+  "2023": {
+   "all_2w": 17732363.0,
+   "e_2w": 901859.0,
+   "penetration_pct": 5.09
+  },
+  "2024": {
+   "all_2w": 19663992.0,
+   "e_2w": 1214787.0,
+   "penetration_pct": 6.18
+  },
+  "2025": {
+   "all_2w": 21043218.0,
+   "e_2w": 1342287.0,
+   "penetration_pct": 6.38
+  },
+  "2026 YTD": {
+   "all_2w": 23459123.0,
+   "e_2w": 2110529.0,
+   "penetration_pct": 9.0
+  }
+ },
+ "universe_share_2025_pct": 87.4,
+ "universe_share_2026ytd_pct": 88.2,
+ "base_ranking": [
+  [
+   "KARNATAKA",
+   67.5
+  ],
+  [
+   "MAHARASHTRA",
+   57.2
+  ],
+  [
+   "TAMIL NADU",
+   51.5
+  ],
+  [
+   "DELHI",
+   50.9
+  ],
+  [
+   "ODISHA",
+   50.3
+  ],
+  [
+   "ANDHRA PRADESH",
+   38.5
+  ],
+  [
+   "RAJASTHAN",
+   37.1
+  ],
+  [
+   "UTTAR PRADESH",
+   36.2
+  ],
+  [
+   "MADHYA PRADESH",
+   35.8
+  ],
+  [
+   "TELANGANA",
+   35.6
+  ],
+  [
+   "KERALA",
+   33.4
+  ],
+  [
+   "GUJARAT",
+   9.9
+  ]
+ ],
+ "top3": [
+  "KARNATAKA",
+  "MAHARASHTRA",
+  "TAMIL NADU"
+ ],
+ "top3_count": {
+  "KARNATAKA": 5,
+  "MAHARASHTRA": 3,
+  "TAMIL NADU": 4,
+  "DELHI": 2,
+  "ODISHA": 1,
+  "ANDHRA PRADESH": 0,
+  "RAJASTHAN": 0,
+  "UTTAR PRADESH": 0,
+  "MADHYA PRADESH": 0,
+  "TELANGANA": 0,
+  "KERALA": 0,
+  "GUJARAT": 0
+ },
+ "ranks": {
+  "KARNATAKA": {
+   "Base case": 1,
+   "Demand-led": 1,
+   "Policy-neutral": 1,
+   "Entrant-friendly": 1,
+   "Equal weights": 1
+  },
+  "MAHARASHTRA": {
+   "Base case": 2,
+   "Demand-led": 2,
+   "Policy-neutral": 3,
+   "Entrant-friendly": 4,
+   "Equal weights": 4
+  },
+  "TAMIL NADU": {
+   "Base case": 3,
+   "Demand-led": 3,
+   "Policy-neutral": 2,
+   "Entrant-friendly": 3,
+   "Equal weights": 5
+  },
+  "DELHI": {
+   "Base case": 4,
+   "Demand-led": 8,
+   "Policy-neutral": 7,
+   "Entrant-friendly": 2,
+   "Equal weights": 2
+  },
+  "ODISHA": {
+   "Base case": 5,
+   "Demand-led": 5,
+   "Policy-neutral": 6,
+   "Entrant-friendly": 5,
+   "Equal weights": 3
+  },
+  "ANDHRA PRADESH": {
+   "Base case": 6,
+   "Demand-led": 11,
+   "Policy-neutral": 10,
+   "Entrant-friendly": 6,
+   "Equal weights": 6
+  },
+  "RAJASTHAN": {
+   "Base case": 7,
+   "Demand-led": 10,
+   "Policy-neutral": 11,
+   "Entrant-friendly": 8,
+   "Equal weights": 8
+  },
+  "UTTAR PRADESH": {
+   "Base case": 8,
+   "Demand-led": 4,
+   "Policy-neutral": 4,
+   "Entrant-friendly": 10,
+   "Equal weights": 11
+  },
+  "MADHYA PRADESH": {
+   "Base case": 9,
+   "Demand-led": 6,
+   "Policy-neutral": 5,
+   "Entrant-friendly": 11,
+   "Equal weights": 10
+  },
+  "TELANGANA": {
+   "Base case": 10,
+   "Demand-led": 9,
+   "Policy-neutral": 9,
+   "Entrant-friendly": 7,
+   "Equal weights": 7
+  },
+  "KERALA": {
+   "Base case": 11,
+   "Demand-led": 7,
+   "Policy-neutral": 8,
+   "Entrant-friendly": 9,
+   "Equal weights": 9
+  },
+  "GUJARAT": {
+   "Base case": 12,
+   "Demand-led": 12,
+   "Policy-neutral": 12,
+   "Entrant-friendly": 12,
+   "Equal weights": 12
+  }
+ },
+ "top3_units_2026ytd": 804246
+}
